@@ -1,0 +1,24 @@
+{
+ "schema": "ax-telegram/1",
+ "posts": {
+  "2026-12-08": {
+   "message_id": 2,
+   "hash": "6c893bcc179a2323",
+   "sent_at": "2026-12-08T17:41:56+09:00",
+   "edited_at": null
+  }
+ },
+ "check": {
+  "ok": true,
+  "bot": "@hc_marketing_daily_tingyi84_bot",
+  "chat": "@hc_marketing_daily_tingyi84",
+  "title": "마케팅전략팀 Daily Newsletter",
+  "subscribers": 2,
+  "error": null,
+  "at": "2026-12-08T17:41:56+09:00"
+ },
+ "last": {
+  "at": "2026-12-08T17:41:56+09:00",
+  "result": "2026-12-08 게시"
+ }
+}
