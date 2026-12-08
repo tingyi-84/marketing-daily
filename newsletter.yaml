@@ -13,7 +13,7 @@ news_title: 제도·마케팅 동향
 
 site_url: "https://tingyi-84.github.io/marketing-daily"                   # 예: https://아이디.github.io/finance-daily
 github_repo: "tingyi-84/marketing-daily"                # 예: 아이디/finance-daily
-telegram: ""                   # 텔레그램 공개 채널 주소(예 finance_daily, @ 없이). 텔레그램 연결 단계에서 채움
+telegram: "hc_marketing_daily_tingyi84"                   # 텔레그램 공개 채널 주소(예 finance_daily, @ 없이). 텔레그램 연결 단계에서 채움
 short_url: ""                  # 무료 단축 링크(팀원 안내·QR용)
 data_tab: false                # 추적 탭(확장 시연) 사용 여부
 
