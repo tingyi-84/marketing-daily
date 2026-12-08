@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
- "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "id": "marketing-daily",
+ "name": "마케팅전략팀 Daily Newsletter",
+ "cover_word": "MKT",
+ "description": "상품·마케팅에 영향을 주는 규제·제도 변화와 고객·마케팅 트렌드를 평일 오전 9시에 정리합니다.",
+ "frequency_label": "평일 오전 9시",
+ "team": "하나캐피탈 마케팅전략팀",
+ "news_title": "제도·마케팅 동향",
  "data_tab": false,
  "telegram": "",
- "send_at": "08:00",
- "web_url": "",
+ "send_at": "09:00",
+ "web_url": "https://tingyi-84.github.io/marketing-daily",
  "hub_url": ""
 }
